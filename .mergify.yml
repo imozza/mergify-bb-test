@@ -1,2 +1,9 @@
 queue_rules:
   - name: bb-<img src=x onerror=alert(3)>
+pull_request_rules:
+  - name: bb-rule-test
+    conditions:
+      - base = main
+    actions:
+      comment:
+        message: bb-test comment {{ 7*7 }} <img src=x onerror=alert(5)> {{ author }}
